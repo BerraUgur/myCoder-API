@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|c:\\users\\berra\\desktop\\mycoder\\mycoder-api\\mycoder-api\\controllers\\codercommentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|solutionrelative:mycoder-api\\controllers\\codercommentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|c:\\users\\berra\\desktop\\mycoder\\mycoder-api\\mycoder-api\\models\\coder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|solutionrelative:mycoder-api\\models\\coder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|c:\\users\\berra\\desktop\\mycoder\\mycoder-api\\mycoder-api\\controllers\\communicatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|solutionrelative:mycoder-api\\controllers\\communicatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|c:\\users\\berra\\desktop\\mycoder\\mycoder-api\\mycoder-api\\controllers\\coderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5FE6130-DDFD-4ED2-A498-BB16D4F46BE6}|MyCoder-API\\MyCoder-API.csproj|solutionrelative:mycoder-api\\controllers\\coderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Coder.cs",
+              "DocumentMoniker": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Models\\Coder.cs",
+              "RelativeDocumentMoniker": "MyCoder-API\\Models\\Coder.cs",
+              "ToolTip": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Models\\Coder.cs",
+              "RelativeToolTip": "MyCoder-API\\Models\\Coder.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-23T18:40:31.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CommunicateController.cs",
+              "DocumentMoniker": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Controllers\\CommunicateController.cs",
+              "RelativeDocumentMoniker": "MyCoder-API\\Controllers\\CommunicateController.cs",
+              "ToolTip": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Controllers\\CommunicateController.cs",
+              "RelativeToolTip": "MyCoder-API\\Controllers\\CommunicateController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-23T18:40:18.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CodersController.cs",
+              "DocumentMoniker": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Controllers\\CodersController.cs",
+              "RelativeDocumentMoniker": "MyCoder-API\\Controllers\\CodersController.cs",
+              "ToolTip": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Controllers\\CodersController.cs",
+              "RelativeToolTip": "MyCoder-API\\Controllers\\CodersController.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAAA8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-23T14:40:04.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CoderCommentsController.cs",
+              "DocumentMoniker": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Controllers\\CoderCommentsController.cs",
+              "RelativeDocumentMoniker": "MyCoder-API\\Controllers\\CoderCommentsController.cs",
+              "ToolTip": "C:\\Users\\berra\\Desktop\\MyCoder\\MyCoder-API\\MyCoder-API\\Controllers\\CoderCommentsController.cs",
+              "RelativeToolTip": "MyCoder-API\\Controllers\\CoderCommentsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-23T18:40:21.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
